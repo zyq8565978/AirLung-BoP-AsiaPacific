@@ -1,0 +1,621 @@
+country_territory,country,iso3,year,subregion,population,gdp_per_capita,gdp_imputed_flag,pm25
+Kazakhstan,Kazakhstan,KAZ,2010,Central Asia,16836810,8793.07589980782,False,30.42386
+Kyrgyzstan,Kyrgyzstan,KGZ,2010,Central Asia,5467059,876.954476440354,False,44.68326
+Tajikistan,Tajikistan,TJK,2010,Central Asia,7652141,737.338883219356,False,63.40423
+Turkmenistan,Turkmenistan,TKM,2010,Central Asia,5564356,4058.53937000739,False,31.48364
+Uzbekistan,Uzbekistan,UZB,2010,Central Asia,28385506,1956.78127255673,False,48.51926
+China,China,CHN,2010,East Asia,1337705000,4629.24551710077,False,47.18253
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2010,East Asia,24987258,573.0,True,50.40548
+Japan,Japan,JPN,2010,East Asia,128070000,45378.1378109399,False,14.2207
+Mongolia,Mongolia,MNG,2010,East Asia,2738622,2625.21881402433,False,45.20481
+Republic of Korea,Republic of Korea,KOR,2010,East Asia,49554112,24071.2620526362,False,29.83355
+Australia,Australia,AUS,2010,Oceania,22031750,52313.8939041213,False,9.03381
+Fiji,Fiji,FJI,2010,Oceania,910419,3449.14452883369,False,7.19301
+Kiribati,Kiribati,KIR,2010,Oceania,108704,1522.10068744154,False,7.59778
+Marshall Islands,Marshall Islands,MHL,2010,Oceania,52044,3095.45768964722,False,7.2692
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2010,Oceania,107540,2715.26873721406,False,7.55417
+Nauru,Nauru,NRU,2010,Oceania,10043,4735.92000502092,False,7.4968
+New Zealand,New Zealand,NZL,2010,Oceania,4350700,33761.9009639947,False,9.34902
+Palau,Palau,PLW,2010,Oceania,18396,10018.065238367,False,7.22831
+Papua New Guinea,Papua New Guinea,PNG,2010,Oceania,7633523,1866.86889851208,False,8.65084
+Samoa,Samoa,WSM,2010,Oceania,193023,3524.2479246203,False,7.40466
+Solomon Islands,Solomon Islands,SLB,2010,Oceania,532968,1685.14535823757,False,7.41903
+Tonga,Tonga,TON,2010,Oceania,107400,3416.08356601207,False,7.14405
+Tuvalu,Tuvalu,TUV,2010,Oceania,10614,3024.8170790571,False,6.76436
+Vanuatu,Vanuatu,VUT,2010,Oceania,238248,2815.18828985779,False,8.08733
+Afghanistan,Afghanistan,AFG,2010,South Asia,28284089,560.621505463146,False,68.96605
+Bangladesh,Bangladesh,BGD,2010,South Asia,152201981,757.385280361508,False,49.42935
+Bhutan,Bhutan,BTN,2010,South Asia,701632,2435.5798056672,False,29.51405
+India,India,IND,2010,South Asia,1243481564,1347.51939071367,False,55.16824
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2010,South Asia,77420842,6291.19443655454,False,29.88702
+Maldives,Maldives,MDV,2010,South Asia,360792,7173.59601844692,False,13.38913
+Nepal,Nepal,NPL,2010,South Asia,27341952,585.278491984574,False,39.77933
+Pakistan,Pakistan,PAK,2010,South Asia,199239047,987.304571124485,False,56.40357
+Sri Lanka,Sri Lanka,LKA,2010,South Asia,20879089,2808.36245207687,False,24.99107
+Brunei Darussalam,Brunei Darussalam,BRN,2010,Southeast Asia,392332,34937.5555357155,False,8.33369
+Cambodia,Cambodia,KHM,2010,Southeast Asia,14500726,952.274616324008,False,18.84915
+Indonesia,Indonesia,IDN,2010,Southeast Asia,246305322,3065.68348377765,False,20.59222
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2010,Southeast Asia,6334194,1125.91610151261,False,22.85893
+Malaysia,Malaysia,MYS,2010,Southeast Asia,28655776,8899.34505544675,False,22.67492
+Myanmar,Myanmar,MMR,2010,Southeast Asia,49024382,1010.53417343401,False,29.45053
+Philippines,Philippines,PHL,2010,Southeast Asia,96337125,2162.91375885614,False,23.81843
+Singapore,Singapore,SGP,2010,Southeast Asia,5076732,47236.683084953,False,16.89388
+Thailand,Thailand,THA,2010,Southeast Asia,68579447,4973.86288823778,False,26.36311
+Timor-Leste,Timor-Leste,TLS,2010,Southeast Asia,1084679,813.060177250597,False,20.7535
+Viet Nam,Viet Nam,VNM,2010,Southeast Asia,87455152,1683.16182443979,False,22.36823
+Armenia,Armenia,ARM,2010,Western Asia,3044800,3041.34450723339,False,40.89928
+Azerbaijan,Azerbaijan,AZE,2010,Western Asia,9054332,5843.5337683582,False,30.1081
+Bahrain,Bahrain,BHR,2010,Western Asia,1228543,21819.3291098099,False,55.87221
+Cyprus,Cyprus,CYP,2010,Western Asia,1127816,31105.02734375,False,18.5258
+Georgia,Georgia,GEO,2010,Western Asia,3786695,3281.72930937343,False,22.83911
+Iraq,Iraq,IRQ,2010,Western Asia,31045366,4461.75196161555,False,39.31795
+Israel,Israel,ISR,2010,Western Asia,7623600,31398.9266927022,False,24.22698
+Jordan,Jordan,JOR,2010,Western Asia,7297043,4139.04283161368,False,24.53118
+Kuwait,Kuwait,KWT,2010,Western Asia,2943372,39212.252220155,False,66.5074
+Lebanon,Lebanon,LBN,2010,Western Asia,5041288,7625.81051551165,False,24.23999
+Oman,Oman,OMN,2010,Western Asia,2757446,23570.1798147325,False,35.53593
+Qatar,Qatar,QAT,2010,Western Asia,1616832,77387.2936379616,False,64.27163
+Saudi Arabia,Saudi Arabia,SAU,2010,Western Asia,23978487,22028.3901426586,False,56.55127
+Syrian Arab Republic,Syrian Arab Republic,SYR,2010,Western Asia,22482421,2730.61487784917,False,25.07604
+Türkiye,Türkiye,TUR,2010,Western Asia,73142150,10698.9699409757,False,23.73719
+United Arab Emirates,United Arab Emirates,ARE,2010,Western Asia,6869838,44795.2846234991,False,43.70844
+Yemen,Yemen,YEM,2010,Western Asia,26754387,1155.20305261418,False,38.82749
+occupied Palestinian territory,occupied Palestinian territory,PSE,2010,Western Asia,3786161,2557.07562356699,False,29.4186
+Kazakhstan,Kazakhstan,KAZ,2011,Central Asia,17066002,11287.1464926039,False,34.57333
+Kyrgyzstan,Kyrgyzstan,KGZ,2011,Central Asia,5546587,1117.40174350185,False,50.69917
+Tajikistan,Tajikistan,TJK,2011,Central Asia,7824785,833.601978202852,False,71.80428
+Turkmenistan,Turkmenistan,TKM,2011,Central Asia,5683417,5143.61929334647,False,35.85101
+Uzbekistan,Uzbekistan,UZB,2011,Central Asia,28823196,2338.55462817306,False,55.09954
+China,China,CHN,2011,East Asia,1345035000,5703.76027973346,False,51.9203
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2011,East Asia,25097874,642.0,True,55.17787
+Japan,Japan,JPN,2011,East Asia,127833000,49122.077634247,False,13.90566
+Mongolia,Mongolia,MNG,2011,East Asia,2786317,3736.04201455077,False,51.57723
+Republic of Korea,Republic of Korea,KOR,2011,East Asia,49936638,26175.2398553363,False,29.35337
+Australia,Australia,AUS,2011,Oceania,22340024,62799.3895017032,False,8.0759
+Fiji,Fiji,FJI,2011,Oceania,912989,4139.60288609702,False,7.03749
+Kiribati,Kiribati,KIR,2011,Oceania,110647,1771.12926848792,False,7.61922
+Marshall Islands,Marshall Islands,MHL,2011,Oceania,51907,3319.39815439151,False,7.07336
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2011,Oceania,107698,2859.8488365615,False,7.3519
+Nauru,Nauru,NRU,2011,Oceania,10098,6444.03642094634,False,7.57982
+New Zealand,New Zealand,NZL,2011,Oceania,4384000,38425.829997974,False,8.54013
+Palau,Palau,PLW,2011,Oceania,18078,10795.639900708,False,7.60687
+Papua New Guinea,Papua New Guinea,PNG,2011,Oceania,7859346,2288.37591141234,False,8.27803
+Samoa,Samoa,WSM,2011,Oceania,194713,3821.50678264479,False,7.48468
+Solomon Islands,Solomon Islands,SLB,2011,Oceania,552945,1924.05795643133,False,7.37153
+Tonga,Tonga,TON,2011,Oceania,107570,3849.99375750134,False,7.05185
+Tuvalu,Tuvalu,TUV,2011,Oceania,10780,3636.08139989792,False,6.94843
+Vanuatu,Vanuatu,VUT,2011,Oceania,243474,3163.1861645138,False,8.2336
+Afghanistan,Afghanistan,AFG,2011,South Asia,29347708,606.694676337726,False,66.94454
+Bangladesh,Bangladesh,BGD,2011,South Asia,153591076,837.336944695647,False,49.96579
+Bhutan,Bhutan,BTN,2011,South Asia,709377,2787.97967608562,False,29.08522
+India,India,IND,2011,South Asia,1261224954,1445.46127486037,False,55.05154
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2011,South Asia,78383598,8025.68743364356,False,29.6127
+Maldives,Maldives,MDV,2011,South Asia,373674,7424.520410971,False,12.37565
+Nepal,Nepal,NPL,2011,South Asia,27464494,785.518656222132,False,39.48479
+Pakistan,Pakistan,PAK,2011,South Asia,203746065,1131.73513834324,False,55.33722
+Sri Lanka,Sri Lanka,LKA,2011,South Asia,21009048,3224.95745082305,False,23.20591
+Brunei Darussalam,Brunei Darussalam,BRN,2011,Southeast Asia,399389,46382.8274255349,False,8.41756
+Cambodia,Cambodia,KHM,2011,Southeast Asia,14722584,1088.98152823081,False,17.31448
+Indonesia,Indonesia,IDN,2011,Southeast Asia,249470032,3579.46442466152,False,19.12046
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2011,Southeast Asia,6426590,1361.54704394913,False,20.19389
+Malaysia,Malaysia,MYS,2011,Southeast Asia,29162039,10217.1068585031,False,21.03622
+Myanmar,Myanmar,MMR,2011,Southeast Asia,49419820,1213.62898703376,False,26.63846
+Philippines,Philippines,PHL,2011,Southeast Asia,98248614,2383.91892522087,False,22.13145
+Singapore,Singapore,SGP,2011,Southeast Asia,5183688,53891.4570264372,False,16.53947
+Thailand,Thailand,THA,2011,Southeast Asia,69007208,5373.6232832898,False,24.16447
+Timor-Leste,Timor-Leste,TLS,2011,Southeast Asia,1110207,939.045241112693,False,19.57411
+Viet Nam,Viet Nam,VNM,2011,Southeast Asia,88468314,1950.92504174913,False,20.67487
+Armenia,Armenia,ARM,2011,Western Asia,3027900,3349.55309771906,False,46.45905
+Azerbaijan,Azerbaijan,AZE,2011,Western Asia,9173082,7189.81869211976,False,33.92017
+Bahrain,Bahrain,BHR,2011,Western Asia,1195020,25032.7867743333,False,54.68996
+Cyprus,Cyprus,CYP,2011,Western Asia,1146493,32485.8046875,False,17.56798
+Georgia,Georgia,GEO,2011,Western Asia,3756441,4119.66818307193,False,25.97638
+Iraq,Iraq,IRQ,2011,Western Asia,32161424,5775.54229080293,False,38.61172
+Israel,Israel,ISR,2011,Western Asia,7765800,34476.7252065949,False,23.7084
+Jordan,Jordan,JOR,2011,Western Asia,7480424,4363.42800211536,False,24.62581
+Kuwait,Kuwait,KWT,2011,Western Asia,3132814,49169.6063813095,False,65.2794
+Lebanon,Lebanon,LBN,2011,Western Asia,5096020,7834.96257108993,False,23.33959
+Oman,Oman,OMN,2011,Western Asia,3076763,25188.0074151885,False,35.90277
+Qatar,Qatar,QAT,2011,Western Asia,1624761,103261.510293068,False,63.84025
+Saudi Arabia,Saudi Arabia,SAU,2011,Western Asia,25091867,27126.7498747702,False,56.6517
+Syrian Arab Republic,Syrian Arab Republic,SYR,2011,Western Asia,22878098,2952.14372909443,False,24.6198
+Türkiye,Türkiye,TUR,2011,Western Asia,74223629,11373.6355760885,False,23.27972
+United Arab Emirates,United Arab Emirates,ARE,2011,Western Asia,7104538,51921.8890746408,False,43.53498
+Yemen,Yemen,YEM,2011,Western Asia,27582897,1186.47500581215,False,41.0284
+occupied Palestinian territory,occupied Palestinian territory,PSE,2011,Western Asia,3882986,2880.79843707909,False,28.7703
+Kazakhstan,Kazakhstan,KAZ,2012,Central Asia,17306106,12018.7966527993,False,34.81683
+Kyrgyzstan,Kyrgyzstan,KGZ,2012,Central Asia,5652076,1168.62244675446,False,50.3221
+Tajikistan,Tajikistan,TJK,2012,Central Asia,8014084,952.452819695469,False,71.50028
+Turkmenistan,Turkmenistan,TKM,2012,Central Asia,5808546,6053.8748468749,False,35.59832
+Uzbekistan,Uzbekistan,UZB,2012,Central Asia,29261903,2573.95586785056,False,54.87665
+China,China,CHN,2012,East Asia,1354190000,6405.0574241349,False,53.43098
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2012,East Asia,25211728,648.0,True,56.46034
+Japan,Japan,JPN,2012,East Asia,127629000,49626.6830327571,False,12.37181
+Mongolia,Mongolia,MNG,2012,East Asia,2839705,4328.89001905655,False,52.19057
+Republic of Korea,Republic of Korea,KOR,2012,East Asia,50199853,26600.5477433903,False,26.17924
+Australia,Australia,AUS,2012,Oceania,22733465,68301.4402512587,False,7.31418
+Fiji,Fiji,FJI,2012,Oceania,914918,4341.40338748749,False,7.10199
+Kiribati,Kiribati,KIR,2012,Oceania,112284,1843.55336349889,False,7.54133
+Marshall Islands,Marshall Islands,MHL,2012,Oceania,51419,3514.26515490383,False,7.1185
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2012,Oceania,107890,3003.05867086848,False,7.46286
+Nauru,Nauru,NRU,2012,Oceania,10267,9842.77032731856,False,7.4037
+New Zealand,New Zealand,NZL,2012,Oceania,4408100,40041.7524816244,False,7.67365
+Palau,Palau,PLW,2012,Oceania,17765,12098.4124331551,False,7.77952
+Papua New Guinea,Papua New Guinea,PNG,2012,Oceania,8081390,2635.0873631547,False,8.38956
+Samoa,Samoa,WSM,2012,Oceania,196498,3934.60320799981,False,7.55718
+Solomon Islands,Solomon Islands,SLB,2012,Oceania,573606,2066.25738638356,False,7.42724
+Tonga,Tonga,TON,2012,Oceania,107460,4384.17058724217,False,7.1031
+Tuvalu,Tuvalu,TUV,2012,Oceania,10934,3598.46163091053,False,6.86974
+Vanuatu,Vanuatu,VUT,2012,Oceania,248883,3004.78416664293,False,8.19068
+Afghanistan,Afghanistan,AFG,2012,South Asia,30560034,651.417134470046,False,68.25744
+Bangladesh,Bangladesh,BGD,2012,South Asia,155070101,859.680536375497,False,50.8172
+Bhutan,Bhutan,BTN,2012,South Asia,717279,2751.2128864294,False,30.02531
+India,India,IND,2012,South Asia,1278674502,1429.32199520032,False,55.71659
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2012,South Asia,79370580,8114.08099831877,False,29.63387
+Maldives,Maldives,MDV,2012,South Asia,386818,7461.29703686309,False,13.26983
+Nepal,Nepal,NPL,2012,South Asia,27534915,788.202937148377,False,40.43541
+Pakistan,Pakistan,PAK,2012,South Asia,207667125,1204.36475491585,False,56.29123
+Sri Lanka,Sri Lanka,LKA,2012,South Asia,21169458,3327.77612404326,False,24.60746
+Brunei Darussalam,Brunei Darussalam,BRN,2012,Southeast Asia,405557,46968.5971164922,False,7.61957
+Cambodia,Cambodia,KHM,2012,Southeast Asia,14945085,1192.80263041673,False,18.21766
+Indonesia,Indonesia,IDN,2012,Southeast Asia,252698525,3632.27254030331,False,20.27159
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2012,Southeast Asia,6518978,1563.5650771337,False,21.7454
+Malaysia,Malaysia,MYS,2012,Southeast Asia,29662831,10600.5744240026,False,22.27061
+Myanmar,Myanmar,MMR,2012,Southeast Asia,49837446,1202.6658960055,False,28.51278
+Philippines,Philippines,PHL,2012,Southeast Asia,100175512,2614.61644401308,False,23.35276
+Singapore,Singapore,SGP,2012,Southeast Asia,5312437,55547.5553077786,False,15.20339
+Thailand,Thailand,THA,2012,Southeast Asia,69436098,5725.52802835463,False,25.65632
+Timor-Leste,Timor-Leste,TLS,2012,Southeast Asia,1134885,1022.61903188429,False,20.7288
+Viet Nam,Viet Nam,VNM,2012,Southeast Asia,89510356,2185.11767654291,False,21.67103
+Armenia,Armenia,ARM,2012,Western Asia,3024100,3511.56399687426,False,45.89738
+Azerbaijan,Azerbaijan,AZE,2012,Western Asia,9295784,7495.86527658099,False,33.58166
+Bahrain,Bahrain,BHR,2012,Western Asia,1208964,26438.6733230428,False,54.40328
+Cyprus,Cyprus,CYP,2012,Western Asia,1165397,28991.9296875,False,16.22805
+Georgia,Georgia,GEO,2012,Western Asia,3728874,4530.69533409431,False,25.60431
+Iraq,Iraq,IRQ,2012,Western Asia,33654842,6477.59618450955,False,38.56523
+Israel,Israel,ISR,2012,Western Asia,7910500,33268.7066672115,False,22.15262
+Jordan,Jordan,JOR,2012,Western Asia,7587127,4593.83609729005,False,24.9422
+Kuwait,Kuwait,KWT,2012,Western Asia,3337109,52155.2225833921,False,65.70146
+Lebanon,Lebanon,LBN,2012,Western Asia,5235742,8406.98405608118,False,23.97292
+Oman,Oman,OMN,2012,Western Asia,3547106,24642.2978768596,False,36.9132
+Qatar,Qatar,QAT,2012,Western Asia,1722438,108470.378825036,False,63.83774
+Saudi Arabia,Saudi Arabia,SAU,2012,Western Asia,26168861,28733.4375513452,False,58.60077
+Syrian Arab Republic,Syrian Arab Republic,SYR,2012,Western Asia,22759763,1897.66115018696,False,24.69551
+Türkiye,Türkiye,TUR,2012,Western Asia,75175827,11776.7593362033,False,22.7553
+United Arab Emirates,United Arab Emirates,ARE,2012,Western Asia,7391448,53141.6251661086,False,43.93421
+Yemen,Yemen,YEM,2012,Western Asia,28433647,1245.05068272078,False,42.48632
+occupied Palestinian territory,occupied Palestinian territory,PSE,2012,Western Asia,3979998,3067.43872735614,False,29.45407
+Kazakhstan,Kazakhstan,KAZ,2013,Central Asia,17556502,13478.459627612,False,32.63615
+Kyrgyzstan,Kyrgyzstan,KGZ,2013,Central Asia,5777150,1269.66303464348,False,47.60541
+Tajikistan,Tajikistan,TJK,2013,Central Asia,8216724,1028.19704279396,False,67.16655
+Turkmenistan,Turkmenistan,TKM,2013,Central Asia,5939341,6599.64529055481,False,33.52481
+Uzbekistan,Uzbekistan,UZB,2013,Central Asia,29724065,2781.38869470315,False,51.60295
+China,China,CHN,2013,East Asia,1363240000,7147.03518622344,False,64.92525
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2013,East Asia,25329451,672.0,True,68.48237
+Japan,Japan,JPN,2013,East Asia,127445000,41369.1948479498,False,13.4454
+Mongolia,Mongolia,MNG,2013,East Asia,2899011,4340.14310544449,False,48.76769
+Republic of Korea,Republic of Korea,KOR,2013,East Asia,50428893,28449.3591104972,False,28.54048
+Australia,Australia,AUS,2013,Oceania,23128129,68476.6788496118,False,7.25562
+Fiji,Fiji,FJI,2013,Oceania,916352,4572.44377544245,False,7.12294
+Kiribati,Kiribati,KIR,2013,Oceania,113838,1772.08718317132,False,7.55415
+Marshall Islands,Marshall Islands,MHL,2013,Oceania,50681,3677.90690791421,False,7.2102
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2013,Oceania,108121,2904.1536796737,False,7.64291
+Nauru,Nauru,NRU,2013,Oceania,10517,8974.51886874433,False,7.37316
+New Zealand,New Zealand,NZL,2013,Oceania,4442100,42984.9571801167,False,7.50781
+Palau,Palau,PLW,2013,Oceania,17648,12820.5931621147,False,7.77074
+Papua New Guinea,Papua New Guinea,PNG,2013,Oceania,8302698,2560.77458976327,False,8.38809
+Samoa,Samoa,WSM,2013,Oceania,198268,4023.5254013825,False,7.63588
+Solomon Islands,Solomon Islands,SLB,2013,Oceania,594945,2161.38627543917,False,7.54031
+Tonga,Tonga,TON,2013,Oceania,107078,4219.24670113014,False,7.09433
+Tuvalu,Tuvalu,TUV,2013,Oceania,11001,3510.21640142483,False,6.81201
+Vanuatu,Vanuatu,VUT,2013,Oceania,254482,3392.56675091682,False,8.31014
+Afghanistan,Afghanistan,AFG,2013,South Asia,31622704,637.087099117099,False,72.18289
+Bangladesh,Bangladesh,BGD,2013,South Asia,156532141,958.262989798283,False,52.86825
+Bhutan,Bhutan,BTN,2013,South Asia,725273,2679.95217201538,False,30.6965
+India,India,IND,2013,South Asia,1295829511,1432.84397512195,False,58.2048
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2013,South Asia,80414686,6222.74194840326,False,29.5478
+Maldives,Maldives,MDV,2013,South Asia,400070,8236.08177944126,False,13.66561
+Nepal,Nepal,NPL,2013,South Asia,27589996,803.269595420477,False,41.79461
+Pakistan,Pakistan,PAK,2013,South Asia,211073978,1225.4340119198,False,59.05498
+Sri Lanka,Sri Lanka,LKA,2013,South Asia,20585000,3739.43182292825,False,25.47886
+Brunei Darussalam,Brunei Darussalam,BRN,2013,Southeast Asia,411202,44003.0644273461,False,8.07865
+Cambodia,Cambodia,KHM,2013,Southeast Asia,15170208,1305.6600972686,False,19.1953
+Indonesia,Indonesia,IDN,2013,Southeast Asia,255852467,3566.60284506078,False,20.90741
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2013,Southeast Asia,6611385,1812.51774424651,False,22.53763
+Malaysia,Malaysia,MYS,2013,Southeast Asia,30174265,10713.6407638899,False,23.17544
+Myanmar,Myanmar,MMR,2013,Southeast Asia,50262658,1199.09561597055,False,29.31366
+Philippines,Philippines,PHL,2013,Southeast Asia,102076336,2781.27957677397,False,24.20666
+Singapore,Singapore,SGP,2013,Southeast Asia,5399162,56967.4257940383,False,16.58208
+Thailand,Thailand,THA,2013,Southeast Asia,69845114,6018.08244729255,False,26.61528
+Timor-Leste,Timor-Leste,TLS,2013,Southeast Asia,1158695,1204.56841532931,False,21.11583
+Viet Nam,Viet Nam,VNM,2013,Southeast Asia,90573104,2359.51736472828,False,22.62388
+Armenia,Armenia,ARM,2013,Western Asia,3022000,3680.16692158886,False,42.84965
+Azerbaijan,Azerbaijan,AZE,2013,Western Asia,9416801,7875.34536661549,False,31.35332
+Bahrain,Bahrain,BHR,2013,Western Asia,1253191,26989.7601148469,False,52.80459
+Cyprus,Cyprus,CYP,2013,Western Asia,1183895,27764.7265625,False,16.11813
+Georgia,Georgia,GEO,2013,Western Asia,3717668,4712.00229382665,False,23.91735
+Iraq,Iraq,IRQ,2013,Western Asia,35281989,6650.35282247395,False,38.55701
+Israel,Israel,ISR,2013,Western Asia,8059500,36980.622214228,False,22.07348
+Jordan,Jordan,JOR,2013,Western Asia,7991809,4739.02253641778,False,24.85342
+Kuwait,Kuwait,KWT,2013,Western Asia,3507844,49651.0439275077,False,65.5682
+Lebanon,Lebanon,LBN,2013,Western Asia,5743436,8162.37929361396,False,23.89735
+Oman,Oman,OMN,2013,Western Asia,3833913,23458.0233840053,False,36.20723
+Qatar,Qatar,QAT,2013,Western Asia,1916426,103697.008372373,False,61.36537
+Saudi Arabia,Saudi Arabia,SAU,2013,Western Asia,27624004,27865.465604962,False,57.09528
+Syrian Arab Republic,Syrian Arab Republic,SYR,2013,Western Asia,21666917,985.892669221634,False,24.45901
+Türkiye,Türkiye,TUR,2013,Western Asia,76147624,12635.5570016068,False,23.0713
+United Arab Emirates,United Arab Emirates,ARE,2013,Western Asia,7693031,53247.2278745159,False,42.88311
+Yemen,Yemen,YEM,2013,Western Asia,29312952,1378.75002954928,False,41.02003
+occupied Palestinian territory,occupied Palestinian territory,PSE,2013,Western Asia,4076708,3315.29753909282,False,29.84821
+Kazakhstan,Kazakhstan,KAZ,2014,Central Asia,17816285,12427.7094576939,False,30.90701
+Kyrgyzstan,Kyrgyzstan,KGZ,2014,Central Asia,5905848,1264.52668823891,False,44.59643
+Tajikistan,Tajikistan,TJK,2014,Central Asia,8425552,1081.54402932039,False,63.46351
+Turkmenistan,Turkmenistan,TKM,2014,Central Asia,6075283,7164.14536184006,False,31.92663
+Uzbekistan,Uzbekistan,UZB,2014,Central Asia,30222994,3021.00331668049,False,48.70482
+China,China,CHN,2014,East Asia,1371860000,7781.06597484974,False,55.40258
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2014,East Asia,25451262,702.0,True,60.0937
+Japan,Japan,JPN,2014,East Asia,127276000,39172.8471161948,False,13.41395
+Mongolia,Mongolia,MNG,2014,East Asia,2963113,4126.23975800524,False,47.14049
+Republic of Korea,Republic of Korea,KOR,2014,East Asia,50746659,30667.0912467447,False,28.95136
+Australia,Australia,AUS,2014,Oceania,23475686,62817.2061751737,False,6.91137
+Fiji,Fiji,FJI,2014,Oceania,917585,5293.35676680464,False,7.22564
+Kiribati,Kiribati,KIR,2014,Oceania,115326,1736.70535682101,False,7.33496
+Marshall Islands,Marshall Islands,MHL,2014,Oceania,49796,3735.23977829545,False,6.97074
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2014,Oceania,108396,2915.23672460238,False,7.37491
+Nauru,Nauru,NRU,2014,Oceania,10742,9230.05440328927,False,7.1829
+New Zealand,New Zealand,NZL,2014,Oceania,4516500,44599.8992733675,False,7.19456
+Palau,Palau,PLW,2014,Oceania,17715,13854.730278013,False,7.75975
+Papua New Guinea,Papua New Guinea,PNG,2014,Oceania,8523441,2723.17529825196,False,8.38693
+Samoa,Samoa,WSM,2014,Oceania,200037,3982.68080202084,False,7.55472
+Solomon Islands,Solomon Islands,SLB,2014,Oceania,616908,2164.95289873002,False,7.61513
+Tonga,Tonga,TON,2014,Oceania,106609,4136.59010898445,False,7.20356
+Tuvalu,Tuvalu,TUV,2014,Oceania,10984,3528.85858102782,False,6.78081
+Vanuatu,Vanuatu,VUT,2014,Oceania,260240,3378.36411965135,False,8.35515
+Afghanistan,Afghanistan,AFG,2014,South Asia,32792523,625.054941813938,False,68.05715
+Bangladesh,Bangladesh,BGD,2014,South Asia,157964929,1094.46199702838,False,50.96257
+Bhutan,Bhutan,BTN,2014,South Asia,733139,2849.49998647303,False,29.72429
+India,India,IND,2014,South Asia,1312277191,1553.88396075118,False,55.88501
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2014,South Asia,81502045,5672.06372896319,False,29.05687
+Maldives,Maldives,MDV,2014,South Asia,413617,8939.07416571472,False,12.0814
+Nepal,Nepal,NPL,2014,South Asia,27672370,821.455224911731,False,40.29809
+Pakistan,Pakistan,PAK,2014,South Asia,214264647,1266.61340849959,False,56.2618
+Sri Lanka,Sri Lanka,LKA,2014,South Asia,20778000,3972.04377042271,False,22.65567
+Brunei Darussalam,Brunei Darussalam,BRN,2014,Southeast Asia,416750,41026.5084247957,False,8.01761
+Cambodia,Cambodia,KHM,2014,Southeast Asia,15396772,1431.56396469993,False,17.01531
+Indonesia,Indonesia,IDN,2014,Southeast Asia,258877399,3441.06808464008,False,18.87457
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2014,Southeast Asia,6703172,1981.03910900473,False,20.14811
+Malaysia,Malaysia,MYS,2014,Southeast Asia,30696137,11013.3107334403,False,20.80653
+Myanmar,Myanmar,MMR,2014,Southeast Asia,50681634,1293.00042298688,False,26.07728
+Philippines,Philippines,PHL,2014,Southeast Asia,103767130,2866.83803761407,False,21.54303
+Singapore,Singapore,SGP,2014,Southeast Asia,5469724,57564.8023114977,False,16.62945
+Thailand,Thailand,THA,2014,Southeast Asia,70216367,5801.1978916205,False,23.6639
+Timor-Leste,Timor-Leste,TLS,2014,Southeast Asia,1181903,1224.74957758801,False,19.27231
+Viet Nam,Viet Nam,VNM,2014,Southeast Asia,91679578,2546.38464459903,False,20.07941
+Armenia,Armenia,ARM,2014,Western Asia,3013800,3852.11800610384,False,40.55938
+Azerbaijan,Azerbaijan,AZE,2014,Western Asia,9535079,7890.84028062087,False,29.929
+Bahrain,Bahrain,BHR,2014,Western Asia,1314562,26451.7965647453,False,50.11634
+Cyprus,Cyprus,CYP,2014,Western Asia,1201801,26993.095703125,False,14.88171
+Georgia,Georgia,GEO,2014,Western Asia,3719414,4830.33486170249,False,22.75555
+Iraq,Iraq,IRQ,2014,Western Asia,36550059,6249.39226978969,False,36.63165
+Israel,Israel,ISR,2014,Western Asia,8215700,38265.3651949373,False,20.4316
+Jordan,Jordan,JOR,2014,Western Asia,8791710,4610.60460269382,False,24.47033
+Kuwait,Kuwait,KWT,2014,Western Asia,3665876,44368.7813457751,False,61.95748
+Lebanon,Lebanon,LBN,2014,Western Asia,6346990,7577.6413302369,False,23.82028
+Oman,Oman,OMN,2014,Western Asia,4002439,23160.6502252547,False,34.69059
+Qatar,Qatar,QAT,2014,Western Asia,2151745,95840.6310094498,False,58.29297
+Saudi Arabia,Saudi Arabia,SAU,2014,Western Asia,28309273,27805.4850319422,False,52.95536
+Syrian Arab Republic,Syrian Arab Republic,SYR,2014,Western Asia,20273659,1060.59105887433,False,24.12911
+Türkiye,Türkiye,TUR,2014,Western Asia,77181884,12209.3862327674,False,22.85719
+United Arab Emirates,United Arab Emirates,ARE,2014,Western Asia,8059440,52725.2307981936,False,41.33546
+Yemen,Yemen,YEM,2014,Western Asia,30226309,1430.16420964026,False,38.27183
+occupied Palestinian territory,occupied Palestinian territory,PSE,2014,Western Asia,4173398,3352.11259506043,False,30.03145
+Kazakhstan,Kazakhstan,KAZ,2015,Central Asia,18084169,10196.1226255982,False,30.83178
+Kyrgyzstan,Kyrgyzstan,KGZ,2015,Central Asia,6040036,1105.65193844261,False,44.57756
+Tajikistan,Tajikistan,TJK,2015,Central Asia,8643840,956.916310930656,False,63.27915
+Turkmenistan,Turkmenistan,TKM,2015,Central Asia,6215770,5759.497903834,False,31.44058
+Uzbekistan,Uzbekistan,UZB,2015,Central Asia,30749346,3172.89899391083,False,48.46156
+China,China,CHN,2015,East Asia,1379860000,8175.33285077393,False,51.76256
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2015,East Asia,25575350,654.0,True,56.44233
+Japan,Japan,JPN,2015,East Asia,127141000,35664.6446110613,False,12.75262
+Mongolia,Mongolia,MNG,2015,East Asia,3026864,3838.92126989984,False,47.78887
+Republic of Korea,Republic of Korea,KOR,2015,East Asia,51014947,30171.7906545222,False,27.60665
+Australia,Australia,AUS,2015,Oceania,23815995,56970.3613028094,False,6.6018
+Fiji,Fiji,FJI,2015,Oceania,918578,5097.53106864695,False,7.32313
+Kiribati,Kiribati,KIR,2015,Oceania,116815,1639.85274740652,False,7.30706
+Marshall Islands,Marshall Islands,MHL,2015,Oceania,48800,3764.34426229508,False,7.10208
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2015,Oceania,108716,2869.86276169101,False,7.65392
+Nauru,Nauru,NRU,2015,Oceania,10954,7747.25584993607,False,7.27544
+New Zealand,New Zealand,NZL,2015,Oceania,4609400,38648.7302562109,False,6.93597
+Palau,Palau,PLW,2015,Oceania,17770,15938.3652222848,False,8.01579
+Papua New Guinea,Papua New Guinea,PNG,2015,Oceania,8743246,2484.5963398603,False,8.96576
+Samoa,Samoa,WSM,2015,Oceania,201782,4084.36083819933,False,7.75524
+Solomon Islands,Solomon Islands,SLB,2015,Oceania,639415,2045.47721526649,False,7.85858
+Tonga,Tonga,TON,2015,Oceania,106095,4123.90347238813,False,7.25668
+Tuvalu,Tuvalu,TUV,2015,Oceania,10963,3357.83417700071,False,6.94864
+Vanuatu,Vanuatu,VUT,2015,Oceania,266101,3214.41948587141,False,8.62408
+Afghanistan,Afghanistan,AFG,2015,South Asia,33831764,565.569730408751,False,67.2032
+Bangladesh,Bangladesh,BGD,2015,South Asia,159383179,1224.38647668165,False,50.62575
+Bhutan,Bhutan,BTN,2015,South Asia,740618,2954.04081911097,False,29.04297
+India,India,IND,2015,South Asia,1328024498,1583.99815907985,False,55.47851
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2015,South Asia,82619362,4952.73355532178,False,29.87318
+Maldives,Maldives,MDV,2015,South Asia,428154,9644.90655028145,False,12.22996
+Nepal,Nepal,NPL,2015,South Asia,27823629,875.543635474862,False,39.81822
+Pakistan,Pakistan,PAK,2015,South Asia,217290883,1380.47020838317,False,55.89503
+Sri Lanka,Sri Lanka,LKA,2015,South Asia,20970000,4057.71582716521,False,23.08327
+Brunei Darussalam,Brunei Darussalam,BRN,2015,Southeast Asia,422212,30625.1287744656,False,7.81317
+Cambodia,Cambodia,KHM,2015,Southeast Asia,15623251,1547.32010444393,False,17.4328
+Indonesia,Indonesia,IDN,2015,Southeast Asia,261799249,3288.22269725538,False,19.34402
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2015,Southeast Asia,6801645,2121.01339097363,False,20.54602
+Malaysia,Malaysia,MYS,2015,Southeast Asia,31232798,9648.6797937523,False,21.43982
+Myanmar,Myanmar,MMR,2015,Southeast Asia,51089056,1166.73305546337,False,26.52866
+Philippines,Philippines,PHL,2015,Southeast Asia,105312992,2909.85818010301,False,22.05308
+Singapore,Singapore,SGP,2015,Southeast Asia,5535002,55645.6068614606,False,16.15997
+Thailand,Thailand,THA,2015,Southeast Asia,70540795,5688.85335397884,False,24.10254
+Timor-Leste,Timor-Leste,TLS,2015,Southeast Asia,1205131,1319.59297370991,False,19.42989
+Viet Nam,Viet Nam,VNM,2015,Southeast Asia,92823254,2577.56885340113,False,20.46553
+Armenia,Armenia,ARM,2015,Western Asia,3004600,3512.39350276709,False,40.58537
+Azerbaijan,Azerbaijan,AZE,2015,Western Asia,9649341,5500.50364628486,False,29.66727
+Bahrain,Bahrain,BHR,2015,Western Asia,1370322,23734.0551143019,False,56.37947
+Cyprus,Cyprus,CYP,2015,Western Asia,1219502,23088.4296875,False,15.12686
+Georgia,Georgia,GEO,2015,Western Asia,3725276,4086.6223465965,False,22.56939
+Iraq,Iraq,IRQ,2015,Western Asia,37560535,4440.14189252367,False,39.05414
+Israel,Israel,ISR,2015,Western Asia,8380100,36138.13561386,False,21.65498
+Jordan,Jordan,JOR,2015,Western Asia,9544729,4441.61896013754,False,25.3359
+Kuwait,Kuwait,KWT,2015,Western Asia,3834574,29882.2126495698,False,66.17386
+Lebanon,Lebanon,LBN,2015,Western Asia,6472469,7714.1099998804,False,24.49356
+Oman,Oman,OMN,2015,Western Asia,4184895,18808.3077921839,False,35.84203
+Qatar,Qatar,QAT,2015,Western Asia,2344557,68985.2946961507,False,65.9073
+Saudi Arabia,Saudi Arabia,SAU,2015,Western Asia,29816382,23256.1549553531,False,58.47575
+Syrian Arab Republic,Syrian Arab Republic,SYR,2015,Western Asia,19424618,847.731545352582,False,24.75272
+Türkiye,Türkiye,TUR,2015,Western Asia,78218479,11064.6494504662,False,22.95707
+United Arab Emirates,United Arab Emirates,ARE,2015,Western Asia,8505237,44910.3458860776,False,43.92792
+Yemen,Yemen,YEM,2015,Western Asia,31159379,1362.1738120601,False,41.06106
+occupied Palestinian territory,occupied Palestinian territory,PSE,2015,Western Asia,4270092,3272.15432360708,False,30.4868
+Kazakhstan,Kazakhstan,KAZ,2016,Central Asia,18363600,7475.56688689424,False,30.6633
+Kyrgyzstan,Kyrgyzstan,KGZ,2016,Central Asia,6175338,1103.27489428412,False,44.04963
+Tajikistan,Tajikistan,TJK,2016,Central Asia,8865631,788.710481734485,False,62.72654
+Turkmenistan,Turkmenistan,TKM,2016,Central Asia,6360041,5238.00827202546,False,31.22765
+Uzbekistan,Uzbekistan,UZB,2016,Central Asia,31284568,3128.42307170099,False,48.09068
+China,China,CHN,2016,East Asia,1387790000,8254.86859320357,False,47.61291
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2016,East Asia,25698326,671.0,True,51.03666
+Japan,Japan,JPN,2016,East Asia,127076000,40214.9688631562,False,12.54238
+Mongolia,Mongolia,MNG,2016,East Asia,3088856,3619.90026383792,False,47.50225
+Republic of Korea,Republic of Korea,KOR,2016,East Asia,51217803,30832.0628072516,False,27.25594
+Australia,Australia,AUS,2016,Oceania,24190907,50084.4440606385,False,6.6731
+Fiji,Fiji,FJI,2016,Oceania,919166,5363.79026679243,False,7.38893
+Kiribati,Kiribati,KIR,2016,Oceania,118478,1742.66799324117,False,7.63719
+Marshall Islands,Marshall Islands,MHL,2016,Oceania,47709,4229.80988911945,False,7.2666
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2016,Oceania,109075,2997.93719917488,False,7.73425
+Nauru,Nauru,NRU,2016,Oceania,11150,8748.15632605428,False,7.33435
+New Zealand,New Zealand,NZL,2016,Oceania,4714100,40088.3205470499,False,6.90511
+Palau,Palau,PLW,2016,Oceania,17797,17043.6660673147,False,7.58828
+Papua New Guinea,Papua New Guinea,PNG,2016,Oceania,8961718,2316.39479758492,False,8.68582
+Samoa,Samoa,WSM,2016,Oceania,203499,4147.07097674888,False,7.61736
+Solomon Islands,Solomon Islands,SLB,2016,Oceania,662379,2082.62383124213,False,7.75892
+Tonga,Tonga,TON,2016,Oceania,105524,3987.98618837043,False,7.39788
+Tuvalu,Tuvalu,TUV,2016,Oceania,10930,3808.69755015909,False,6.69649
+Vanuatu,Vanuatu,VUT,2016,Oceania,272087,3339.83436471043,False,8.6638
+Afghanistan,Afghanistan,AFG,2016,South Asia,34700612,522.082215583898,False,64.00314
+Bangladesh,Bangladesh,BGD,2016,South Asia,160811932,1649.28380858601,False,47.77741
+Bhutan,Bhutan,BTN,2016,South Asia,747866,3152.30905106786,False,27.62854
+India,India,IND,2016,South Asia,1343944296,1707.50892912243,False,52.99866
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2016,South Asia,83812228,5710.59947089104,False,29.5019
+Maldives,Maldives,MDV,2016,South Asia,443308,9947.80744731739,False,13.66199
+Nepal,Nepal,NPL,2016,South Asia,27955462,877.256454696737,False,38.42945
+Pakistan,Pakistan,PAK,2016,South Asia,220138869,1424.69161195897,False,53.65099
+Sri Lanka,Sri Lanka,LKA,2016,South Asia,21209000,4149.19189391879,False,25.46074
+Brunei Darussalam,Brunei Darussalam,BRN,2016,Southeast Asia,427564,26663.2972950602,False,7.91286
+Cambodia,Cambodia,KHM,2016,Southeast Asia,15852803,1675.19555711109,False,19.15603
+Indonesia,Indonesia,IDN,2016,Southeast Asia,264627418,3521.46943457574,False,20.77603
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2016,Southeast Asia,6908802,2303.22156035363,False,23.09439
+Malaysia,Malaysia,MYS,2016,Southeast Asia,31789685,9476.53409809923,False,22.88744
+Myanmar,Myanmar,MMR,2016,Southeast Asia,51495696,1229.19713515893,False,29.2509
+Philippines,Philippines,PHL,2016,Southeast Asia,106735719,2985.19564024046,False,23.90306
+Singapore,Singapore,SGP,2016,Southeast Asia,5607283,57204.0340105222,False,15.48455
+Thailand,Thailand,THA,2016,Southeast Asia,70859841,5833.57715617098,False,26.42045
+Timor-Leste,Timor-Leste,TLS,2016,Southeast Asia,1228312,1335.54390089814,False,21.20142
+Viet Nam,Viet Nam,VNM,2016,Southeast Asia,94000117,2735.0604380416,False,22.37486
+Armenia,Armenia,ARM,2016,Western Asia,2992300,3524.42476874707,False,40.0427
+Azerbaijan,Azerbaijan,AZE,2016,Western Asia,9757812,3880.6852276838,False,28.84057
+Bahrain,Bahrain,BHR,2016,Western Asia,1423726,23800.001440631,False,52.90089
+Cyprus,Cyprus,CYP,2016,Western Asia,1237112,24280.044921875,False,13.67356
+Georgia,Georgia,GEO,2016,Western Asia,3727505,4143.40125686315,False,22.23778
+Iraq,Iraq,IRQ,2016,Western Asia,38469627,4334.42096404188,False,38.51472
+Israel,Israel,ISR,2016,Western Asia,8546000,37571.2561196275,False,19.90068
+Jordan,Jordan,JOR,2016,Western Asia,10006367,4366.06999647268,False,24.86565
+Kuwait,Kuwait,KWT,2016,Western Asia,4004096,27323.6890735517,False,64.36795
+Lebanon,Lebanon,LBN,2016,Western Asia,6323060,8089.012088155,False,24.11258
+Oman,Oman,OMN,2016,Western Asia,4390877,17110.1897460545,False,35.53841
+Qatar,Qatar,QAT,2016,Western Asia,2477113,61253.6375482797,False,61.29524
+Saudi Arabia,Saudi Arabia,SAU,2016,Western Asia,30954198,22267.7217050387,False,55.75664
+Syrian Arab Republic,Syrian Arab Republic,SYR,2016,Western Asia,19193834,656.349017520952,False,24.43168
+Türkiye,Türkiye,TUR,2016,Western Asia,79277962,10984.3643169061,False,22.53114
+United Arab Emirates,United Arab Emirates,ARE,2016,Western Asia,8935095,42721.1136110991,False,42.88604
+Yemen,Yemen,YEM,2016,Western Asia,32109010,975.359417003225,False,39.90644
+occupied Palestinian territory,occupied Palestinian territory,PSE,2016,Western Asia,4367088,3527.61382413178,False,30.29228
+Kazakhstan,Kazakhstan,KAZ,2017,Central Asia,18651931,8943.08416791984,False,29.0364
+Kyrgyzstan,Kyrgyzstan,KGZ,2017,Central Asia,6306696,1221.39046807082,False,41.60872
+Tajikistan,Tajikistan,TJK,2017,Central Asia,9085946,829.45714764957,False,59.38627
+Turkmenistan,Turkmenistan,TKM,2017,Central Asia,6507061,5125.54920055808,False,29.49465
+Uzbekistan,Uzbekistan,UZB,2017,Central Asia,31819178,2271.4730109511,False,45.48117
+China,China,CHN,2017,East Asia,1396215000,8979.67652709856,False,46.89996
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2017,East Asia,25817709,691.0,True,50.32324
+Japan,Japan,JPN,2017,East Asia,126972000,39679.8635262948,False,11.89025
+Mongolia,Mongolia,MNG,2017,East Asia,3148917,3645.96708669551,False,45.49607
+Republic of Korea,Republic of Korea,KOR,2017,East Asia,51361911,33296.9845439195,False,25.81438
+Australia,Australia,AUS,2017,Oceania,24592588,54117.547718609,False,6.88756
+Fiji,Fiji,FJI,2017,Oceania,918759,5826.84814459328,False,7.45195
+Kiribati,Kiribati,KIR,2017,Oceania,120275,1854.3326920967,False,7.63061
+Marshall Islands,Marshall Islands,MHL,2017,Oceania,46529,4592.83457628576,False,7.14984
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2017,Oceania,109481,3297.37580036719,False,7.6179
+Nauru,Nauru,NRU,2017,Oceania,11324,9656.97976571484,False,7.44854
+New Zealand,New Zealand,NZL,2017,Oceania,4813600,42912.1537002148,False,7.14232
+Palau,Palau,PLW,2017,Oceania,17812,16280.241199753,False,7.49994
+Papua New Guinea,Papua New Guinea,PNG,2017,Oceania,9178714,2477.76530986323,False,8.8705
+Samoa,Samoa,WSM,2017,Oceania,205415,4307.59381964907,False,7.67308
+Solomon Islands,Solomon Islands,SLB,2017,Oceania,685672,2143.57670489272,False,7.79642
+Tonga,Tonga,TON,2017,Oceania,105356,4365.92929788648,False,7.38038
+Tuvalu,Tuvalu,TUV,2017,Oceania,10869,4165.66338700106,False,6.84562
+Vanuatu,Vanuatu,VUT,2017,Oceania,278507,3585.31798081216,False,8.61743
+Afghanistan,Afghanistan,AFG,2017,South Asia,35688935,525.469770891619,False,61.77561
+Bangladesh,Bangladesh,BGD,2017,South Asia,162186147,1811.08221668646,False,46.18553
+Bhutan,Bhutan,BTN,2017,South Asia,754335,3435.28804735662,False,26.49072
+India,India,IND,2017,South Asia,1359657400,1950.10468280866,False,51.30151
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2017,South Asia,85026754,6000.93346404409,False,30.35325
+Maldives,Maldives,MDV,2017,South Asia,458287,10509.628805812,False,12.51763
+Nepal,Nepal,NPL,2017,South Asia,28011258,1034.28374906846,False,36.76309
+Pakistan,Pakistan,PAK,2017,South Asia,223273967,1519.23459514248,False,51.97565
+Sri Lanka,Sri Lanka,LKA,2017,South Asia,21453000,4398.88828786059,False,22.98816
+Brunei Darussalam,Brunei Darussalam,BRN,2017,Southeast Asia,432772,28024.3824580252,False,7.02539
+Cambodia,Cambodia,KHM,2017,Southeast Asia,16073372,1826.35391688754,False,16.83556
+Indonesia,Indonesia,IDN,2017,Southeast Asia,267346658,3798.88326174526,False,18.41187
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2017,Southeast Asia,7018147,2432.43059478511,False,19.68483
+Malaysia,Malaysia,MYS,2017,Southeast Asia,32355644,9862.54806612235,False,20.3758
+Myanmar,Myanmar,MMR,2017,Southeast Asia,51894938,1272.82241830603,False,25.92626
+Philippines,Philippines,PHL,2017,Southeast Asia,108119693,3038.12124959289,False,21.62402
+Singapore,Singapore,SGP,2017,Southeast Asia,5612253,61436.1325502558,False,14.23202
+Thailand,Thailand,THA,2017,Southeast Asia,71160187,6413.09182530343,False,23.54318
+Timor-Leste,Timor-Leste,TLS,2017,Southeast Asia,1251703,1266.17767952941,False,19.49366
+Viet Nam,Viet Nam,VNM,2017,Southeast Asia,95176977,2956.10992127753,False,20.09941
+Armenia,Armenia,ARM,2017,Western Asia,2979400,3869.05373867752,False,37.75576
+Azerbaijan,Azerbaijan,AZE,2017,Western Asia,9854033,4147.1981423222,False,27.47704
+Bahrain,Bahrain,BHR,2017,Western Asia,1501116,24784.7693514607,False,54.71749
+Cyprus,Cyprus,CYP,2017,Western Asia,1254275,26247.46484375,False,14.60062
+Georgia,Georgia,GEO,2017,Western Asia,3728004,4418.75206546679,False,21.05663
+Iraq,Iraq,IRQ,2017,Western Asia,39337353,4759.2846435467,False,38.85521
+Israel,Israel,ISR,2017,Western Asia,8713300,41013.2575323519,False,19.54361
+Jordan,Jordan,JOR,2017,Western Asia,10234226,4449.34618076611,False,25.28584
+Kuwait,Kuwait,KWT,2017,Western Asia,4154812,29047.6536135703,False,65.62618
+Lebanon,Lebanon,LBN,2017,Western Asia,6160128,8608.21084982387,False,23.53088
+Oman,Oman,OMN,2017,Western Asia,4537396,17820.0661809335,False,35.99423
+Qatar,Qatar,QAT,2017,Western Asia,2545820,63279.8556949332,False,63.11193
+Saudi Arabia,Saudi Arabia,SAU,2017,Western Asia,30977355,23929.2907135982,False,58.46789
+Syrian Arab Republic,Syrian Arab Republic,SYR,2017,Western Asia,19224668,851.501972646386,False,24.82528
+Türkiye,Türkiye,TUR,2017,Western Asia,80312698,10756.3877677883,False,22.88792
+United Arab Emirates,United Arab Emirates,ARE,2017,Western Asia,9223225,43733.6242018215,False,43.32676
+Yemen,Yemen,YEM,2017,Western Asia,33090921,811.165970405745,False,41.32087
+occupied Palestinian territory,occupied Palestinian territory,PSE,2017,Western Asia,4454805,3620.36048715937,False,29.81358
+Kazakhstan,Kazakhstan,KAZ,2018,Central Asia,18932727,9472.48527327758,False,28.46401
+Kyrgyzstan,Kyrgyzstan,KGZ,2018,Central Asia,6444079,1283.5203037417,False,40.99721
+Tajikistan,Tajikistan,TJK,2018,Central Asia,9307333,834.288404578801,False,58.57753
+Turkmenistan,Turkmenistan,TKM,2018,Central Asia,6655524,3911.98557297865,False,29.17182
+Uzbekistan,Uzbekistan,UZB,2018,Central Asia,32373490,1894.09088741408,False,44.62058
+China,China,CHN,2018,East Asia,1402760000,10085.6638148819,False,40.54193
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2018,East Asia,25931147,693.0,True,43.532
+Japan,Japan,JPN,2018,East Asia,126811000,40645.478086519,False,10.86894
+Mongolia,Mongolia,MNG,2018,East Asia,3208189,4107.64288528468,False,44.03985
+Republic of Korea,Republic of Korea,KOR,2018,East Asia,51585058,35363.9508228687,False,23.69667
+Australia,Australia,AUS,2018,Oceania,24963258,57410.1737346009,False,7.10973
+Fiji,Fiji,FJI,2018,Oceania,917180,6085.41979485376,False,7.51985
+Kiribati,Kiribati,KIR,2018,Oceania,122084,1915.56002581991,False,7.66936
+Marshall Islands,Marshall Islands,MHL,2018,Oceania,45285,4858.12079054875,False,7.14241
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2018,Oceania,109909,3584.78377566896,False,7.63087
+Nauru,Nauru,NRU,2018,Oceania,11477,11413.7463016389,False,7.59188
+New Zealand,New Zealand,NZL,2018,Oceania,4900600,43204.1305124872,False,7.44725
+Palau,Palau,PLW,2018,Oceania,17814,16179.877834849,False,7.77358
+Papua New Guinea,Papua New Guinea,PNG,2018,Oceania,9394513,2566.36833735041,False,8.92571
+Samoa,Samoa,WSM,2018,Oceania,207582,4231.81409469194,False,7.77359
+Solomon Islands,Solomon Islands,SLB,2018,Oceania,709101,2278.19908624102,False,7.94788
+Tonga,Tonga,TON,2018,Oceania,105567,4675.04776047973,False,7.46988
+Tuvalu,Tuvalu,TUV,2018,Oceania,10751,4466.12034928245,False,6.93967
+Vanuatu,Vanuatu,VUT,2018,Oceania,285259,3626.18862522473,False,8.80598
+Afghanistan,Afghanistan,AFG,2018,South Asia,36743039,491.337221382603,False,70.25405
+Bangladesh,Bangladesh,BGD,2018,South Asia,163523103,1965.24372731467,False,50.66434
+Bhutan,Bhutan,BTN,2018,South Asia,759759,3400.20417245342,False,28.72968
+India,India,IND,2018,South Asia,1374659064,1966.25455171679,False,55.47787
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2018,South Asia,86117998,4783.01067340237,False,32.17821
+Maldives,Maldives,MDV,2018,South Asia,473099,11423.2838427029,False,12.46575
+Nepal,Nepal,NPL,2018,South Asia,28079689,1179.19843190389,False,40.05945
+Pakistan,Pakistan,PAK,2018,South Asia,226928892,1569.33814626355,False,56.50438
+Sri Lanka,Sri Lanka,LKA,2018,South Asia,21670000,4358.56095905888,False,23.12285
+Brunei Darussalam,Brunei Darussalam,BRN,2018,Southeast Asia,437810,30988.1190267227,False,6.69525
+Cambodia,Cambodia,KHM,2018,Southeast Asia,16274522,2036.67377566578,False,17.16058
+Indonesia,Indonesia,IDN,2018,Southeast Asia,269951846,3860.95353090726,False,18.46806
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2018,Southeast Asia,7128045,2545.1075420815,False,19.68081
+Malaysia,Malaysia,MYS,2018,Southeast Asia,32910967,10901.8019954421,False,20.49619
+Myanmar,Myanmar,MMR,2018,Southeast Asia,52272247,1298.21310320785,False,26.0426
+Philippines,Philippines,PHL,2018,Southeast Asia,109465287,3168.51036609727,False,21.51733
+Singapore,Singapore,SGP,2018,Southeast Asia,5638676,67032.8225769734,False,13.12328
+Thailand,Thailand,THA,2018,Southeast Asia,71376079,7099.77650081458,False,23.68253
+Timor-Leste,Timor-Leste,TLS,2018,Southeast Asia,1275959,1219.46598597604,False,19.65762
+Viet Nam,Viet Nam,VNM,2018,Southeast Asia,96237319,3222.31003125366,False,20.09202
+Armenia,Armenia,ARM,2018,Western Asia,2969000,4196.00562301769,False,37.0863
+Azerbaijan,Azerbaijan,AZE,2018,Western Asia,9939771,4739.7943123408,False,26.96124
+Bahrain,Bahrain,BHR,2018,Western Asia,1503091,26324.4066549559,False,54.49085
+Cyprus,Cyprus,CYP,2018,Western Asia,1270737,29120.38671875,False,15.38302
+Georgia,Georgia,GEO,2018,Western Asia,3726549,4804.0546040444,False,20.65794
+Iraq,Iraq,IRQ,2018,Western Asia,40265624,5646.68932074742,False,39.97648
+Israel,Israel,ISR,2018,Western Asia,8882800,42269.3770257585,False,20.21878
+Jordan,Jordan,JOR,2018,Western Asia,10462306,4533.97658437205,False,25.85406
+Kuwait,Kuwait,KWT,2018,Western Asia,4323515,32067.9623756889,False,66.04878
+Lebanon,Lebanon,LBN,2018,Western Asia,5984119,9174.53666204759,False,24.0801
+Oman,Oman,OMN,2018,Western Asia,4597877,19901.7615642016,False,36.67529
+Qatar,Qatar,QAT,2018,Western Asia,2580734,71039.8490579352,False,62.6647
+Saudi Arabia,Saudi Arabia,SAU,2018,Western Asia,30196281,29360.0658968566,False,58.30433
+Syrian Arab Republic,Syrian Arab Republic,SYR,2018,Western Asia,19577845,1098.06667935023,False,25.1301
+Türkiye,Türkiye,TUR,2018,Western Asia,81407204,9684.11819884721,False,23.28703
+United Arab Emirates,United Arab Emirates,ARE,2018,Western Asia,9346701,47135.3478795605,False,43.09622
+Yemen,Yemen,YEM,2018,Western Asia,34085182,633.887202451545,False,41.6231
+occupied Palestinian territory,occupied Palestinian territory,PSE,2018,Western Asia,4569087,3562.33094270256,False,30.51881
+Kazakhstan,Kazakhstan,KAZ,2019,Central Asia,19209555,9457.12614657136,False,26.50215
+Kyrgyzstan,Kyrgyzstan,KGZ,2019,Central Asia,6590211,1421.99927504102,False,37.58464
+Tajikistan,Tajikistan,TJK,2019,Central Asia,9529966,871.022372934846,False,53.64558
+Turkmenistan,Turkmenistan,TKM,2019,Central Asia,6803944,4365.1152919542,False,26.40925
+Uzbekistan,Uzbekistan,UZB,2019,Central Asia,32964701,2128.66067138334,False,40.97948
+China,China,CHN,2019,East Asia,1407745000,10342.9009524335,False,38.153
+Democratic People's Republic of Korea,Democratic People's Republic of Korea,PRK,2019,East Asia,26037632,644.0,True,41.46032
+Japan,Japan,JPN,2019,East Asia,126633000,41424.8655601543,False,10.83519
+Mongolia,Mongolia,MNG,2019,East Asia,3267673,4347.54610314873,False,41.30377
+Republic of Korea,Republic of Korea,KOR,2019,East Asia,51764822,33826.9443301597,False,24.03774
+Australia,Australia,AUS,2019,Oceania,25334826,55194.7585097428,False,8.93323
+Fiji,Fiji,FJI,2019,Oceania,914899,5842.07344577597,False,7.36073
+Kiribati,Kiribati,KIR,2019,Oceania,123921,1750.24040333237,False,7.61811
+Marshall Islands,Marshall Islands,MHL,2019,Oceania,44007,5292.33985502306,False,7.21485
+Micronesia (Federated States of),Micronesia (Federated States of),FSM,2019,Oceania,110282,3581.72684572278,False,7.78563
+Nauru,Nauru,NRU,2019,Oceania,11587,10801.7705659635,False,7.40486
+New Zealand,New Zealand,NZL,2019,Oceania,4970300,42872.2681243427,False,8.60929
+Palau,Palau,PLW,2019,Oceania,17798,15841.8923474548,False,7.82424
+Papua New Guinea,Papua New Guinea,PNG,2019,Oceania,9609010,2575.77274140393,False,8.88558
+Samoa,Samoa,WSM,2019,Oceania,209780,4351.94234943706,False,7.77989
+Solomon Islands,Solomon Islands,SLB,2019,Oceania,728147,2223.65890942466,False,7.8289
+Tonga,Tonga,TON,2019,Oceania,105669,4788.83350468584,False,7.52079
+Tuvalu,Tuvalu,TUV,2019,Oceania,10581,5115.13075950206,False,6.80654
+Vanuatu,Vanuatu,VUT,2019,Oceania,291985,3635.62344878185,False,8.42148
+Afghanistan,Afghanistan,AFG,2019,South Asia,37856121,496.6025042585,False,62.48616
+Bangladesh,Bangladesh,BGD,2019,South Asia,164913055,2129.79896954606,False,45.98906
+Bhutan,Bhutan,BTN,2019,South Asia,764824,3576.87987100503,False,26.09506
+India,India,IND,2019,South Asia,1389030312,2041.42863698585,False,50.17359
+Iran (Islamic Republic of),Iran (Islamic Republic of),IRN,2019,South Asia,87051648,3997.4935449585,False,31.61622
+Maldives,Maldives,MDV,2019,South Asia,487731,11740.2724029785,False,13.00334
+Nepal,Nepal,NPL,2019,South Asia,28414064,1203.14294706401,False,36.43171
+Pakistan,Pakistan,PAK,2019,South Asia,230800899,1390.41690981745,False,50.13067
+Sri Lanka,Sri Lanka,LKA,2019,South Asia,21803000,4081.94772178134,False,23.87759
+Brunei Darussalam,Brunei Darussalam,BRN,2019,Southeast Asia,442680,30426.5730656528,False,6.86475
+Cambodia,Cambodia,KHM,2019,Southeast Asia,16481304,2225.87705485686,False,17.80251
+Indonesia,Indonesia,IDN,2019,Southeast Asia,272489381,4106.94856160358,False,19.3398
+Lao People's Democratic Republic,Lao People's Democratic Republic,LAO,2019,Southeast Asia,7237636,2589.32081035237,False,21.15498
+Malaysia,Malaysia,MYS,2019,Southeast Asia,33440596,10920.191763972,False,21.52164
+Myanmar,Myanmar,MMR,2019,Southeast Asia,52640713,1425.98954211903,False,27.16498
+Philippines,Philippines,PHL,2019,Southeast Asia,110804683,3400.78949767074,False,22.45141
+Singapore,Singapore,SGP,2019,Southeast Asia,5703569,66068.7003106378,False,13.33302
+Thailand,Thailand,THA,2019,Southeast Asia,71522271,7605.69657797759,False,24.63927
+Timor-Leste,Timor-Leste,TLS,2019,Southeast Asia,1300945,1562.36458881813,False,20.47387
+Viet Nam,Viet Nam,VNM,2019,Southeast Asia,97173776,3440.90025375434,False,20.8923
+Armenia,Armenia,ARM,2019,Western Asia,2962500,4597.22887399548,False,34.12674
+Azerbaijan,Azerbaijan,AZE,2019,Western Asia,10024283,4805.75371765917,False,24.64286
+Bahrain,Bahrain,BHR,2019,Western Asia,1483756,27259.7438599327,False,51.81722
+Cyprus,Cyprus,CYP,2019,Western Asia,1286671,29227.16796875,False,14.51621
+Georgia,Georgia,GEO,2019,Western Asia,3720161,4741.2832715876,False,19.06419
+Iraq,Iraq,IRQ,2019,Western Asia,41192171,5671.8568632942,False,39.28878
+Israel,Israel,ISR,2019,Western Asia,9054000,44091.8678022544,False,19.47101
+Jordan,Jordan,JOR,2019,Western Asia,10671891,4557.79334729121,False,25.87215
+Kuwait,Kuwait,KWT,2019,Western Asia,4442316,31707.8737443551,False,64.07714
+Lebanon,Lebanon,LBN,2019,Western Asia,5794594,8905.88005497437,False,24.234
+Oman,Oman,OMN,2019,Western Asia,4591241,19180.1864152801,False,34.88286
+Qatar,Qatar,QAT,2019,Western Asia,2638657,66841.3013484919,False,59.03746
+Saudi Arabia,Saudi Arabia,SAU,2019,Western Asia,30063799,29566.7933827436,False,57.15638
+Syrian Arab Republic,Syrian Arab Republic,SYR,2019,Western Asia,20353534,1109.53933821464,False,25.14079
+Türkiye,Türkiye,TUR,2019,Western Asia,82579440,9395.23378001368,False,23.25106
+United Arab Emirates,United Arab Emirates,ARE,2019,Western Asia,9445785,45938.6084572227,False,41.7495
+Yemen,Yemen,YEM,2019,Western Asia,35111408,370.0,True,41.60944
+occupied Palestinian territory,occupied Palestinian territory,PSE,2019,Western Asia,4685306,3656.85827137011,False,30.8191
